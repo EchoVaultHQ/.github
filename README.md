@@ -4,8 +4,8 @@ Open-source music management ecosystem.
 
 ## Projects
 
-- 🎵 **EchoVault** — Desktop music application
-- 💻 **EchoVault CLI** — Official command-line interface
+- **EchoVault** — Desktop music application
+- **EchoVault CLI** — Official command-line interface
 
 ## Vision
 
