@@ -6,6 +6,7 @@ Open-source music management ecosystem.
 
 - **EchoVault** — Desktop music application
 - **EchoVault CLI** — Official command-line interface
+- **EchoVault Flac Enhancer** - CLI tool to enhance lossy audio to a lossless format
 
 ## Vision
 
