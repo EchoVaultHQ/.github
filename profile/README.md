@@ -6,8 +6,12 @@ Open-source music management ecosystem.
 
 - **EchoVault** — Desktop music application
 - **EchoVault CLI** — Official command-line interface
-- **EchoVault Flac Enhancer** - CLI tool to enhance lossy audio to a lossless format
+- **EchoVault Flac Enhancer** — CLI wrapper for [audioreconstruction](https://github.com/rohan-prasen/audioreconstruction)
 
 ## Vision
 
 Build fast, modern, open-source tools for managing, organizing, and enjoying your music library.
+
+## Credits
+
+- **Core Audio Reconstruction:** Built by [@rohan-prasen](https://github.com/rohan-prasen) in [audioreconstruction](https://github.com/rohan-prasen/audioreconstruction). EchoVault Flac Enhancer acts as a CLI wrapper over his underlying engine.
