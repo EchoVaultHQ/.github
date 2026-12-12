@@ -7,6 +7,7 @@ Open-source music management ecosystem.
 - **EchoVault** — Desktop music application
 - **EchoVault CLI** — Official command-line interface
 - **EchoVault Flac Enhancer** — CLI wrapper for [audioreconstruction](https://github.com/rohan-prasen/audioreconstruction)
+- **EchoVault Engine** — Native audio engine in Rust, in development: gapless playback, ALAC/AIFF/WavPack/DSD and exclusive, bit-perfect output (WASAPI, CoreAudio, ALSA)
 
 ## Vision
 
